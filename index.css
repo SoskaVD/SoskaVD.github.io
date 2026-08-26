@@ -1,0 +1,224 @@
+/* === Reset y Base === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0a0e1a;
+    color: #e2e8f0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* === Header === */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: #1a1f2e;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #334155;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #60a5fa;
+    font-weight: 600;
+}
+
+/* === Filtro === */
+.filter-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.filter-container label {
+    font-size: 0.95rem;
+    color: #94a3b8;
+}
+
+#member-select {
+    padding: 10px 16px;
+    background-color: #252b3d;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#member-select:hover {
+    border-color: #60a5fa;
+}
+
+#member-select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* === Grid para ver todos === */
+.grid-all {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
+    gap: 25px;
+}
+
+/* === Tarjeta de integrante === */
+.member-card {
+    background-color: #1a1f2e;
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #334155;
+}
+
+.member-card h2 {
+    font-size: 1.4rem;
+    color: #60a5fa;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #334155;
+}
+
+/* === Tabla de horarios === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {
+    padding: 10px 6px;
+    text-align: center;
+    border: 1px solid #252b3d;
+    font-size: 0.82rem;
+}
+
+th {
+    background-color: #252b3d;
+    color: #60a5fa;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    letter-spacing: 0.5px;
+}
+
+.time-cell {
+    background-color: #1e2433;
+    color: #94a3b8;
+    font-weight: 500;
+    font-size: 0.78rem;
+    width: 60px;
+}
+
+/* === Celdas de estado === */
+.cell-libre {
+    background-color: #0f1320;
+    color: #475569;
+}
+
+.cell-clases {
+    background-color: #1e3a5f;
+    color: #93c5fd;
+    font-weight: 500;
+}
+
+.cell-trabajo {
+    background-color: #3d2200;
+    color: #fbbf24;
+    font-weight: 500;
+}
+
+.cell-combined {
+    background-color: #151a2a;
+    padding: 4px 6px;
+    vertical-align: middle;
+}
+
+.combined-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 0.72rem;
+    line-height: 1.3;
+}
+
+.name-clases {
+    color: #93c5fd;
+    font-weight: 500;
+}
+
+.name-trabajo {
+    color: #fbbf24;
+    font-weight: 500;
+}
+
+/* === Leyenda === */
+.legend {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #334155;
+    flex-wrap: wrap;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: #94a3b8;
+}
+
+.legend-box {
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.legend-clases {
+    background-color: #1e3a5f;
+    border: 1px solid #3b82f6;
+}
+
+.legend-trabajo {
+    background-color: #3d2200;
+    border: 1px solid #f59e0b;
+}
+
+.legend-libre {
+    background-color: #0f1320;
+    border: 1px solid #475569;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .grid-all {
+        grid-template-columns: 1fr;
+    }
+
+    th, td {
+        padding: 6px 3px;
+        font-size: 0.72rem;
+    }
+
+    .time-cell {
+        width: 48px;
+    }
+}
